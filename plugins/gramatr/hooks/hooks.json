@@ -55,7 +55,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/precompact-seal.js",
+            "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/precompact-seal.js --codex",
             "timeout": 10,
             "async": false
           }
@@ -137,7 +137,7 @@
           },
           {
             "type": "command",
-            "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/session-end-seal.js",
+            "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/session-end-seal.js --codex",
             "timeout": 10,
             "async": false
           }
