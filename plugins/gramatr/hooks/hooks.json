@@ -125,12 +125,6 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/classification-feedback.js",
-            "timeout": 8,
-            "async": false
-          },
-          {
-            "type": "command",
             "command": "node ${CLAUDE_PLUGIN_ROOT}/bin/compliance-telemetry.js",
             "timeout": 5,
             "async": false
